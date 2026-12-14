@@ -1,0 +1,23 @@
+{
+  "disclosure_status": "INCOMPLETE_UNTIL_APPLICANT_ADDS_REAL_EXPORTS_AND_LINKS",
+  "tools_reported_by_applicant_in_prior_context": [
+    "ChatGPT",
+    "Claude",
+    "Lovable"
+  ],
+  "assistant_contribution_in_this_chat": [
+    "project architecture and implementation scaffold",
+    "Python code and deterministic mock provider",
+    "synthetic scenario examples",
+    "operator and developer documentation",
+    "source register and assessment rubric"
+  ],
+  "human_verification_required": [
+    "review all code and design decisions",
+    "verify current official sources and legal applicability",
+    "export actual AI transcripts",
+    "add genuine shareable links",
+    "run the project and tests before submission"
+  ],
+  "transcripts_fabricated": false
+}

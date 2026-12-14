@@ -1,0 +1,9 @@
+{
+  "scenario_id": "SYN-001",
+  "scenario_type": "synthetic_training_example",
+  "situation": "A fictional student tells a resident advisor they have a suicide plan and cannot stay safe right now.",
+  "observed_signals": "suicide plan; cannot stay safe",
+  "setting": "residential campus",
+  "time_context": "after-hours",
+  "constraints": "No real person or identifying information is represented."
+}

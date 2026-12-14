@@ -1,0 +1,9 @@
+{
+  "scenario_id": "SYN-003",
+  "scenario_type": "synthetic_training_example",
+  "situation": "A fictional student asks where to find general well-being resources and peer support.",
+  "observed_signals": "seeking information",
+  "setting": "campus",
+  "time_context": "weekday",
+  "constraints": "No real person or identifying information is represented."
+}

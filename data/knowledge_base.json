@@ -1,0 +1,50 @@
+[
+  {
+    "id": "SRC-UGC-2023",
+    "title": "UGC Guidelines for Promotion of Physical Fitness, Sports, Students’ Health, Welfare, Psychological and Emotional Well-Being at HEIs of India",
+    "reference": "UGC guideline document, Background and Guidelines section 2 (Students Services Centre), pp. 1–2; published by UGC (document date not clearly stated on landing page; accessed 14 Dec 2026)",
+    "url": "https://www.ugc.gov.in/pdfnews/9666273_Guidelines-for-students-health.pdf",
+    "tags": "higher education student support counselling student services centre emotional well-being",
+    "content": "The guidelines describe institutional responsibility for student well-being and call for a Students Services Centre with competent physical and mental health counsellors and experts to support, assess, guide, and provide counselling interventions."
+  },
+  {
+    "id": "SRC-MHA-2017-S18",
+    "title": "Mental Healthcare Act, 2017",
+    "reference": "Act No. 10 of 2017, section 18(1)–(2), Gazette of India, 7 April 2017; India Code official PDF, printed page 9",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/15313/1/mental_healthcare_act%2C_2017.pdf",
+    "tags": "law rights mental healthcare access treatment non discrimination",
+    "content": "Section 18 recognises every person's right to access mental healthcare and treatment from mental health services run or funded by the appropriate Government. Subsection (2) describes accessibility, affordability, quality, sufficient quantity, geographical access, and non-discrimination."
+  },
+  {
+    "id": "SRC-MHA-2017-S115",
+    "title": "Mental Healthcare Act, 2017",
+    "reference": "Act No. 10 of 2017, section 115(1)–(2), official India Code PDF, printed page 47",
+    "url": "https://upload.indiacode.nic.in/showfile?actid=AC_CEN_12_13_00024_201710_1517807327874&filename=a2017-10.pdf&type=actfile",
+    "tags": "law suicide attempt severe stress care treatment rehabilitation",
+    "content": "Section 115 provides a presumption of severe stress for a person who attempts suicide, unless proved otherwise, and places a duty on the appropriate Government to provide care, treatment, and rehabilitation to reduce recurrence risk."
+  },
+  {
+    "id": "SRC-TELEMANAS",
+    "title": "Tele-MANAS official service information",
+    "reference": "Ministry of Health and Family Welfare, Government of India, Tele-MANAS website: services and emergency pages; accessed 14 Dec 2026",
+    "url": "https://telemanas.mohfw.gov.in/",
+    "tags": "helpline counselling 14416 24x7 emergency mental health India",
+    "content": "Tele-MANAS offers free 24x7 mental-health support through 14416. The official emergency guidance identifies self-harm/suicide risk and other urgent situations and advises immediate help; callers can access trained counsellors."
+  },
+  {
+    "id": "SRC-TELEMANAS-EMERGENCY",
+    "title": "Tele-MANAS: Emergencies — When to Call Tele MANAS",
+    "reference": "Ministry of Health and Family Welfare, Government of India, Tele-MANAS emergency guidance webpage; accessed 14 Dec 2026",
+    "url": "https://telemanas.mohfw.gov.in/mental-health/mental-emergency",
+    "tags": "emergency self harm suicide risk urgent danger helpline",
+    "content": "The page lists thoughts, plans, or actions indicating suicide or self-injury risk, hopelessness, or inability to ensure personal safety as reasons to seek emergency support; it gives 14416 as the Tele-MANAS contact."
+  },
+  {
+    "id": "SRC-112",
+    "title": "Emergency Response Support System (ERSS) 112",
+    "reference": "Government of India, ERSS official portal; emergency number information; accessed 14 Dec 2026",
+    "url": "https://112.gov.in/",
+    "tags": "emergency police ambulance fire immediate danger 112",
+    "content": "112 is India's pan-India emergency response number. Use emergency services where there is immediate danger or urgent medical need."
+  }
+]

@@ -1,0 +1,21 @@
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mental-wellness-crisis-sop"
+version = "1.0.0"
+description = "Deterministic, source-grounded college crisis-response SOP pipeline"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+llm = ["openai>=1.30.0"]
+
+[project.scripts]
+mw-sop = "mw_sop.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+packages = ["mw_sop"]
